@@ -4,7 +4,6 @@
   "private": true,
   "description": "Promote a Google Play release from one track to another",
   "main": "lib/main.js",
-  "type": "module",
   "scripts": {
     "build": "tsc",
     "format": "prettier --write '**/*.ts'",
