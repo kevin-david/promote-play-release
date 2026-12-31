@@ -2,10 +2,11 @@
 /** @type {import('jest').Config} */
 const config = {
     clearMocks: true,
+    extensionsToTreatAsEsm: ['.ts'],
     moduleFileExtensions: ['js', 'ts'],
     testMatch: ['**/*.test.ts'],
     transform: {
-        '^.+\\.ts$': 'ts-jest'
+        '^.+\\.ts$': ['ts-jest', { useESM: true }]
     },
     verbose: true
 };
